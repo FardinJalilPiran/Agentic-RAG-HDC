@@ -282,7 +282,3 @@ data/papers/               # master_index.json (released)
   year   = {2026}
 }
 ```
-
-## Acknowledgment
-
-Supported by the National Science Foundation, United States, grant 2434519.
