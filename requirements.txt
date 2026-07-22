@@ -1,0 +1,47 @@
+# ──────────────────────────────────────────────────────────────────────
+# torch — install separately FIRST for Blackwell CUDA 12.8 support:
+#   pip install torch torchvision torchaudio \
+#     --index-url https://download.pytorch.org/whl/cu128
+#
+# torchhd — install separately from git (latest fixes, not PyPI):
+#   pip install git+https://github.com/hyperdimensional-computing/torchhd.git
+#
+# After those two, run: pip install -r requirements.txt
+# ──────────────────────────────────────────────────────────────────────
+
+# ── Paper collection ──────────────────────────────────────────────────
+requests>=2.31.0
+feedparser>=6.0.11
+tenacity>=8.2.3
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+
+# ── PDF processing ────────────────────────────────────────────────────
+pymupdf>=1.24.0
+pdfplumber>=0.11.0
+Pillow>=10.2.0
+langchain-text-splitters>=0.2.0
+
+# ── Embedding & vector store ──────────────────────────────────────────
+sentence-transformers>=3.0.0
+qdrant-client>=1.9.0
+
+# ── LLM / VLM via Ollama ──────────────────────────────────────────────
+ollama>=0.3.0
+
+# ── HDC validator ─────────────────────────────────────────────────────
+optuna>=3.6.0
+scikit-learn>=1.4.0
+numpy>=1.26.0
+pandas>=2.2.0
+
+# ── API ───────────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+
+# ── UI ────────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── Utilities ─────────────────────────────────────────────────────────
+loguru>=0.7.2
