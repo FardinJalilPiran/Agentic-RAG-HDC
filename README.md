@@ -12,9 +12,9 @@ configuration is **not** the answer. It is enqueued as the first trial of a
 constrained multi-objective search over accuracy and inference memory, and
 every candidate the search proposes is measured.
 
-This repository accompanies the paper *An Agentic Retrieval-Augmented
+This repository accompanies the paper *[An Agentic Retrieval-Augmented
 Vision-Language Recommendation System for Hyperdimensional Encoding
-Optimization*.
+Optimization](https://www.preprints.org/manuscript/202608.1849/v1)*.
 
 ---
 
@@ -274,11 +274,15 @@ data/papers/               # master_index.json (released)
 
 ## Citation
 
+If you use this work, please cite:
+
 ```bibtex
 @article{piran2026agentic,
-  title  = {An Agentic Retrieval-Augmented Vision-Language Recommendation
-            System for Hyperdimensional Encoding Optimization},
-  author = {Jalil Piran, Fardin and Malhotra, Rajiv and Imani, Farhad},
-  year   = {2026}
+  title   = {An Agentic Retrieval-Augmented Vision-Language Recommendation System for Hyperdimensional Encoding Optimization},
+  author  = {Jalil Piran, Fardin and Malhotra, Rajiv and Imani, Farhad},
+  journal = {Preprints},
+  year    = {2026},
+  note    = {Preprint 202608.1849},
+  url     = {https://www.preprints.org/manuscript/202608.1849/v1}
 }
 ```
