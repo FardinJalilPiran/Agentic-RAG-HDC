@@ -122,7 +122,7 @@ Requires Python 3.10+, a CUDA GPU, Docker, and Ollama.
 
 ```bash
 git clone https://github.com/FardinJalilPiran/Agentic-RAG-HDC.git
-cd <repo>
+cd Agentic-RAG-HDC
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
