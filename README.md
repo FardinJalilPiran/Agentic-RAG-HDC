@@ -121,7 +121,7 @@ b(none) = 32 bits,  b(binary) = b(bipolar) = 1 bit
 Requires Python 3.10+, a CUDA GPU, Docker, and Ollama.
 
 ```bash
-git clone https://github.com/FardinJalilPiran/Agentic-RAG-HDC
+git clone https://github.com/FardinJalilPiran/Agentic-RAG-HDC.git
 cd <repo>
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
